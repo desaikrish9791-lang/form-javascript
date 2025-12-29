@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+     <form class="form-box" onsubmit="return validateForm()">
+    <h2>Login Form</h2>
+    
+    <input type="text" id="name" placeholder="Enter Name">
+    <small id="nameErr"></small>
+
+    <input type="email" id="email" placeholder="Enter Email">
+    <small id="emailErr"></small>
+
+    <input type="password" id="password" placeholder="Enter Password">
+    <small id="passErr"></small>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
